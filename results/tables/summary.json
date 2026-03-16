@@ -1,0 +1,19 @@
+{
+  "default_config": {
+    "window_size": 8,
+    "edge_threshold": 12.0,
+    "min_samples": 12
+  },
+  "x2_runtime_seconds": {
+    "nearest_seconds": 0.005674560554325581,
+    "bilinear_seconds": 0.013030973263084888,
+    "bicubic_seconds": 0.03304638899862766,
+    "nedi_seconds": 42.21923476830125
+  },
+  "x2_crop_box": [
+    303,
+    64,
+    431,
+    192
+  ]
+}

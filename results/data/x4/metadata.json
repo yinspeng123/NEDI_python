@@ -1,0 +1,49 @@
+{
+  "reference_shape": [
+    509,
+    509
+  ],
+  "low_resolution_shape": [
+    128,
+    128
+  ],
+  "crop_box": [
+    303,
+    64,
+    431,
+    192
+  ],
+  "config": {
+    "window_size": 8,
+    "edge_threshold": 12.0,
+    "min_samples": 12
+  },
+  "runtime_seconds": {
+    "nearest_seconds": 0.003771989606320858,
+    "bilinear_seconds": 0.007906680926680565,
+    "bicubic_seconds": 0.02282288670539856,
+    "nedi_seconds": 49.51714519876987
+  },
+  "nedi_internal_stats_stage1": {
+    "phase1_cells_total": 16129.0,
+    "phase1_cells_nedi": 8555.0,
+    "phase1_cells_fallback": 7574.0,
+    "phase1_samples_mean": 53.82337814143776,
+    "phase2_cells_total": 64516.0,
+    "phase2_cells_nedi": 14728.0,
+    "phase2_cells_fallback": 49788.0,
+    "phase2_samples_mean": 53.306423139598046,
+    "nedi_ratio_total": 0.28870977741955484
+  },
+  "nedi_internal_stats_stage2": {
+    "phase1_cells_total": 64516.0,
+    "phase1_cells_nedi": 19918.0,
+    "phase1_cells_fallback": 44598.0,
+    "phase1_samples_mean": 51.99588312079526,
+    "phase2_cells_total": 258064.0,
+    "phase2_cells_nedi": 31291.0,
+    "phase2_cells_fallback": 226773.0,
+    "phase2_samples_mean": 52.697420983669424,
+    "nedi_ratio_total": 0.158748217496435
+  }
+}
